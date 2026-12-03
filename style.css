@@ -1,1 +1,224 @@
-*{box-sizing:border-box}body{margin:0;background:#fcf4f5;color:#45343a;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif}header,footer{text-align:center;padding:24px}header a{font-weight:800;font-size:28px;color:#ad526b;text-decoration:none}nav{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;font-size:14px}a{color:#a34661}main{max-width:800px;margin:0 auto;padding:20px}article,.card{background:white;border:1px solid #f0dce1;border-radius:20px;padding:clamp(20px,5vw,40px);margin-bottom:20px}h1,h2{color:#a34661;line-height:1.5}h1{font-size:30px}h2{font-size:20px} .hero{text-align:center;padding:45px 20px}.heart{font-size:60px;color:#c77b8d}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{text-decoration:none;color:inherit;margin:0;padding:20px}.note{font-size:14px;color:#755b63}footer{font-size:13px}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fcf4f5;
+    color: #45343a;
+    font: 16px/1.85 -apple-system, BlinkMacSystemFont,
+        "Hiragino Sans", sans-serif;
+}
+
+/* ヘッダー・フッター */
+
+header,
+footer {
+    text-align: center;
+    padding: 24px;
+}
+
+/* Futari+のロゴ */
+
+header > a {
+    font-weight: 800;
+    font-size: 28px;
+    color: #ad526b;
+    text-decoration: none;
+}
+
+/* ナビゲーション */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #a34661;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+a {
+    color: #a34661;
+}
+
+/* メインコンテンツ */
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+article,
+.card {
+    background: white;
+    border: 1px solid #f0dce1;
+    border-radius: 20px;
+    padding: clamp(20px, 5vw, 40px);
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+}
+
+/* 見出し */
+
+h1,
+h2 {
+    color: #a34661;
+    line-height: 1.5;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+/* ホーム画面 */
+
+.hero {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.hero h1 span {
+    display: inline-block;
+}
+
+.heart {
+    font-size: 60px;
+    color: #c77b8d;
+}
+
+/* リンクカード */
+
+.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+    gap: 12px;
+}
+
+.card {
+    text-decoration: none;
+    color: inherit;
+    margin: 0;
+    padding: 20px;
+}
+
+.note {
+    font-size: 14px;
+    color: #755b63;
+}
+
+footer {
+    font-size: 13px;
+}
+
+/* スマートフォン対応 */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    header,
+    footer {
+        padding: 20px 10px;
+    }
+
+    header > a {
+        font-size: 26px;
+    }
+
+    header nav,
+    footer nav {
+        flex-wrap: nowrap;
+        gap: 12px;
+    }
+
+    header nav a,
+    footer nav a {
+        font-size: 13px;
+        margin: 0;
+        white-space: nowrap;
+    }
+
+    main {
+        padding: 14px;
+    }
+
+    article,
+    .card {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    .hero {
+        padding: 35px 16px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+        line-height: 1.6;
+    }
+
+    .hero h1 span {
+        display: block;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .heart {
+        font-size: 50px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 小さいスマートフォン対応 */
+
+@media screen and (max-width: 360px) {
+
+    header nav,
+    footer nav {
+        gap: 6px;
+    }
+
+    header nav a,
+    footer nav a {
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+}
